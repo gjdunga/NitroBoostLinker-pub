@@ -1,0 +1,23 @@
+{
+  "DiscordBotToken": "PUT_YOUR_BOT_TOKEN_HERE",
+  "DiscordGuildId": 0,
+  "OxidePermissionName": "NitroBoost",
+  "AlsoCreateOxideGroup": true,
+  "OxideGroupName": "NitroBoost",
+  "GrantGroupIfExistsOnly": true,
+  "TreatPremiumSinceAsBoost": true,
+  "UseBoosterRoleCheck": true,
+  "BoosterRoleId": 0,
+  "BoosterRoleName": "",
+  "VerificationCodeLength": 6,
+  "VerificationCodeTTLSeconds": 600,
+  "RevalidationIntervalMinutes": 60,
+  "RateLimitPerPlayerPerMinute": 6,
+  "DiscordApiBase": "https://discord.com/api/v10",
+  "HttpTimeoutSeconds": 15,
+  "SendDMTemplate": "Your Rust verification code is: **{CODE}**\nReturn to the server and run: `/nitroverify {CODE}`",
+  "DebugLogging": false,
+  "ImageLibraryPluginNames": ["ImageLibrary", "Image Library", "image-library"],
+  "RustKitsPluginNames": ["Kits", "Rust Kits", "rust-kits"],
+  "CustomAutoKitsPluginNames": ["Custom Auto Kits", "CustomAutoKits", "custom-auto-kits"]
+}
