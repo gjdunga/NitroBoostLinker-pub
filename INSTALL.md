@@ -1,6 +1,6 @@
 # Installation Guide
 
-This guide walks you through installing **Nitro Boost Linker v5.4.4** on a Rust
+This guide walks you through installing **Nitro Boost Linker v6.0.3** on a Rust
 dedicated server running Oxide (uMod). Plan on ~10 minutes if you already have a
 Discord application; ~20 minutes if you need to create one from scratch.
 
@@ -28,7 +28,7 @@ By the end of this guide:
 | Requirement | Minimum | Recommended |
 |---|---|---|
 | Rust dedicated server | Current Facepunch release | Current Facepunch release |
-| Oxide.Rust | 2.0.7022 | 2.0.7245 or newer |
+| Oxide.Rust | 2.0.7022 | 2.0.7423 or newer |
 | [Image Library](https://umod.org/plugins/image-library) | Latest | Latest |
 | [Rust Kits](https://umod.org/plugins/rust-kits) | Latest | Latest |
 | [Custom Auto Kits](https://umod.org/plugins/custom-auto-kits) | Latest | Latest |
@@ -47,10 +47,16 @@ Drop these files into the matching paths under your server's Oxide installation:
 ```text
 oxide/plugins/NitroBoostLinker.cs
 oxide/lang/en/NitroBoostLinker.json
-oxide/lang/ru/NitroBoostLinker.json
 oxide/lang/es/NitroBoostLinker.json
+oxide/lang/ru/NitroBoostLinker.json
 oxide/lang/la/NitroBoostLinker.json
+oxide/lang/zh-CN/NitroBoostLinker.json
+oxide/lang/de/NitroBoostLinker.json
+oxide/lang/fr/NitroBoostLinker.json
+oxide/lang/pt/NitroBoostLinker.json
 ```
+
+All 8 standard locales are bundled: `en`, `es`, `ru`, `la`, `zh-CN`, `de`, `fr`, `pt`.
 
 The `oxide/config/NitroBoostLinker.json` file in this repository is a **sample only**
 — Oxide generates the live config on first load. Use it as a reference when you want
@@ -241,6 +247,12 @@ For anything else, `/nitrodiag` is your friend. The same output is appended to
    - `oxide/logs/NitroBoostLinker.txt`
 3. Remove the Oxide permission everywhere it was referenced (e.g. in your Custom
    Auto Kits kit definitions). The plugin does not auto-clean these.
+
+---
+
+## 12. License
+
+GPL-3.0. See [LICENSE](LICENSE) for the full terms.
 
 ---
 

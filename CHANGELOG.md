@@ -1,15 +1,15 @@
 # Changelog
 
 All notable changes to Nitro Boost Linker will be documented in this file.
+Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); dates are UTC.
 
 Maintainer: Gabriel Dungan, DunganSoft Technologies.
 
 ---
 
-## 6.0.2 - 2026-12-17
-
+## [6.0.3] - 2026-12-17
 ### Changed
-- Maintenance release: refreshed the build and release tooling and verified compatibility against the latest Oxide and Carbon upstream references. No gameplay, configuration, or API changes.
+- Codefling/standard maintenance release: aligned documentation, licensing, install text, 8-locale listing, dependency notes, source documentation, and release checks with the DunganSoft Plugin Standard. Refreshed build tooling and verified compatibility against the latest Oxide and Carbon upstream references. No gameplay, configuration, or API changes.
 
 ## 6.0.1 - 2026-06-11
 

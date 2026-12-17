@@ -12,7 +12,7 @@ can unlock VIP kits, perks, or commands for them.
 - **Maintainer:** Gabriel Dungan, DunganSoft Technologies
 - **License:** GPL-3.0
 - **Repository:** <https://github.com/gjdunga/NitroBoostLinker-pub>
-- **Current release:** **v6.0.2** — see [CHANGELOG.md](CHANGELOG.md)
+- **Current release:** **v6.0.3** — see [CHANGELOG.md](CHANGELOG.md)
 
 ---
 
@@ -46,8 +46,8 @@ Rust-server plugins.
 - **Built-in diagnostics.** `/nitrodiag` prints a full health report (dependency
   status, configured Discord IDs, link counts, rate-limit settings) and tees it to
   `oxide/logs/NitroBoostLinker.txt`.
-- **Localized.** Player-facing strings ship in English, Spanish, Russian, and Latin.
-  Add `oxide/lang/<locale>/NitroBoostLinker.json` for any additional locale.
+- **Localized.** Player-facing strings ship in all 8 standard locales: `en`, `es`,
+  `ru`, `la`, `zh-CN`, `de`, `fr`, `pt`.
 - **Security-reviewed.** SSRF-hardened API base, modulo-bias-free cryptographic code
   generation, ownership-checked verification codes, PII-free debug logging, rate
   limiting with periodic cleanup, and on-disk data validation. See
@@ -60,7 +60,7 @@ Rust-server plugins.
 | Requirement | Where to get it |
 |---|---|
 | Rust dedicated server | Facepunch (latest release) |
-| Oxide.Rust 2.0.7022 or newer (verified through 2.0.7245) | <https://umod.org> |
+| Oxide.Rust 2.0.7022 or newer (verified through 2.0.7423) | <https://umod.org> |
 | [Image Library](https://umod.org/plugins/image-library) | uMod |
 | [Rust Kits](https://umod.org/plugins/rust-kits) | uMod |
 | [Custom Auto Kits](https://umod.org/plugins/custom-auto-kits) | uMod |
@@ -134,7 +134,7 @@ allocation spikes, ultra-low rate limits, or runaway HTTP timeouts.
 
 - Covalence-only. The plugin makes no direct references to Assembly-CSharp game types,
   so monthly Facepunch Rust force-wipe updates do not require a rebuild.
-- Verified against Oxide.Rust 2.0.7245.
+- Verified against Oxide.Rust 2.0.7423.
 - C# language features used compile cleanly on every Oxide-supported .NET target
   (no value tuples, no `record` types, no nullable reference types).
 
@@ -162,3 +162,9 @@ To report a security issue privately, see the **Reporting security issues** sect
 Bug reports, pull requests, and translations are welcome. Start with
 [CONTRIBUTING.md](CONTRIBUTING.md) — it covers the local build loop, the test
 checklist, the locale-file format, and the security-disclosure process.
+
+---
+
+## License
+
+GPL-3.0 — see [LICENSE](LICENSE) for the full terms.
